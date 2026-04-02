@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Manager photo placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1a22"/>
+      <stop offset="100%" stop-color="#1a2b38"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect x="130" y="120" width="940" height="660" rx="22" fill="none" stroke="#2a4153" stroke-width="6" stroke-dasharray="14 12"/>
+  <circle cx="600" cy="360" r="95" fill="#2a4153"/>
+  <path d="M420 635c45-108 140-160 180-160s134 52 180 160" fill="#2a4153"/>
+  <text x="600" y="770" fill="#9eb0bd" font-family="Arial, sans-serif" font-size="38" text-anchor="middle">Replace with Manager Photo</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-label="Business photo placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10202a"/>
+      <stop offset="100%" stop-color="#1f3645"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="900" fill="url(#bg)"/>
+  <rect x="85" y="85" width="1230" height="730" rx="24" fill="none" stroke="#335064" stroke-width="6" stroke-dasharray="16 14"/>
+  <rect x="220" y="260" width="960" height="320" rx="16" fill="#2a4153"/>
+  <text x="700" y="430" fill="#c9d7df" font-family="Arial, sans-serif" font-size="58" text-anchor="middle">Business Photo Area</text>
+  <text x="700" y="770" fill="#9eb0bd" font-family="Arial, sans-serif" font-size="34" text-anchor="middle">Replace with Shop Exterior / Team / Service Bay</text>
+</svg>
